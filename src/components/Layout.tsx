@@ -1,4 +1,4 @@
-import { Outlet } from "react-router-dom"
+import { Outlet } from "react-router-dom";
 
 const Layout = () => (
   <div className={"max-w-[1440px] mx-auto"}>
@@ -8,10 +8,8 @@ const Layout = () => (
 
     <Outlet />
 
-    <footer>
-
-    </footer>
+    <footer></footer>
   </div>
-)
+);
 
 export default Layout;
