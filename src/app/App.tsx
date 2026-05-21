@@ -1,6 +1,6 @@
 import { Routes, Route } from "react-router-dom";
-import Layout from "./components/Layout.tsx";
-import HomePage from "./pages/HomePage.tsx";
+import Layout from "src/shared/ui/layout/Layout.tsx";
+import HomePage from "src/pages/home-page/ui/HomePage.tsx";
 
 const App = () => {
   return (
