@@ -1,14 +1,11 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "./styles/index.css";
-import App from "./App.tsx";
 import "./lib/sentry.ts";
-import { BrowserRouter } from "react-router-dom";
+import AppRouter from "src/app/providers/router/ui/AppRouter.tsx";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <BrowserRouter>
-      <App />
-    </BrowserRouter>
+    <AppRouter />
   </StrictMode>,
 );
