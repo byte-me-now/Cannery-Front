@@ -1,11 +1,11 @@
 import type { RouteObject } from "react-router-dom";
 
 import { Home, VacancyDetails } from "src/pages";
-import Layout from "src/shared/ui/layout/Layout.tsx";
+import App from "src/app/App";
 
 const routes: RouteObject[] = [
   {
-    element: <Layout />,
+    element: <App />,
     children: [
       {
         path: "/",
