@@ -4,7 +4,12 @@ const AuthModalTrigger = () => {
   const open = useAuthModalStore((state) => state.open);
 
   return (
-    <button className={"text-accent text-body"} onClick={open}>
+    <button
+      className={
+        "text-accent text-body transition-all duration-200 hover:opacity-70"
+      }
+      onClick={open}
+    >
       Sign in
     </button>
   );
