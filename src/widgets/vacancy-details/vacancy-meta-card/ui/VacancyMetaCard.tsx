@@ -1,14 +1,14 @@
 import { vacancyMeta } from "src/entities/vacancy/model/vacancyMeta.ts";
 import Hr from "src/shared/ui/hr/Hr.tsx";
-import type { Vacancy } from "src/entities/vacancy/model/types.ts";
 import { Fragment } from "react";
 import { VacancyMetaRow } from "src/widgets/vacancy-details/vacancy-meta-card/ui/VacancyMetaRow.tsx";
+import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
 
-interface Props {
-  vacancy: Vacancy;
-}
+export const VacancyMetaCard = () => {
+  const { vacancy } = useVacancyStore();
 
-export const VacancyMetaCard = ({ vacancy }: Props) => {
+  if (!vacancy) return null;
+
   return (
     <>
       {vacancyMeta.map((item) => (
@@ -17,11 +17,7 @@ export const VacancyMetaCard = ({ vacancy }: Props) => {
           <VacancyMetaRow
             icon={item.icon}
             label={item.label}
-            points={
-              vacancy.fullDescription[
-                item.value as keyof typeof vacancy.fullDescription
-              ] as string[]
-            }
+            points={vacancy.fullDescription[item.value]}
           />
         </Fragment>
       ))}

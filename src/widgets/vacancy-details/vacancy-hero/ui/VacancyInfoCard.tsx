@@ -1,15 +1,12 @@
-import type { Vacancy } from "src/entities/vacancy/model/types.ts";
-import {
-  MetaItem,
-  MetaText,
-} from "src/entities/vacancy/ui/vacancy-meta-item.tsx";
+import { MetaItem } from "src/entities/vacancy/ui/vacancy-meta-item.tsx";
+import { MetaText } from "src/entities/vacancy/ui/vacancy-meta-text.tsx";
 import { getVacancyMetaConfig } from "src/widgets/vacancy-details/vacancy-hero/lib/getVacancyMetaConfig.ts";
+import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
 
-interface Props {
-  vacancy: Vacancy;
-}
+const VacancyInfoCard = () => {
+  const { vacancy } = useVacancyStore();
+  if (!vacancy) return null;
 
-const VacancyInfoCard = ({ vacancy }: Props) => {
   const metaItems = getVacancyMetaConfig(vacancy);
 
   return (

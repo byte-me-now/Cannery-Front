@@ -1,0 +1,17 @@
+const VacancyMetaPointsList = ({ points }: { points: string | string[] }) => {
+  return (
+    <ul className={"list-disc list-inside"}>
+      {typeof points === "string" ? (
+        <p className={"text-zinc-400 max-w-[300px]"}>{points}</p>
+      ) : (
+        points.map((point) => (
+          <li key={point} className={"text-zinc-400 text-body"}>
+            {point}
+          </li>
+        ))
+      )}
+    </ul>
+  );
+};
+
+export default VacancyMetaPointsList;

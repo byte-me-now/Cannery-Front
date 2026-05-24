@@ -1,7 +1,11 @@
 import { ArrowUpRight, MapPin } from "lucide-react";
-import type { Vacancy } from "src/entities/vacancy/model/types.ts";
+import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
 
-const VacancyGeneralInfo = ({ vacancy }: { vacancy: Vacancy }) => {
+const VacancyGeneralInfo = () => {
+  const { vacancy } = useVacancyStore();
+
+  if (!vacancy) return null;
+
   return (
     <div className={"space-y-5"}>
       <p
