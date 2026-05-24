@@ -5,9 +5,9 @@ import PageTransition from "src/shared/ui/page-transition/PageTransition.tsx";
 
 const App = () => {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen flex flex-col bg-background">
       <Header />
-      <main>
+      <main className={"flex-grow"}>
         <PageTransition>
           <Outlet />
         </PageTransition>

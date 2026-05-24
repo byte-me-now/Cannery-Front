@@ -1,0 +1,36 @@
+import {
+  BriefcaseBusiness,
+  Calendar1,
+  Clock8,
+  type LucideIcon,
+} from "lucide-react";
+import type { Vacancy } from "src/entities/vacancy/model/types.ts";
+import { formatDate } from "src/shared/lib/date/formatDate.ts";
+
+interface MetaConfigItem {
+  id: string;
+  icon: LucideIcon;
+  label: string;
+  value: string;
+}
+
+export const getVacancyMetaConfig = (vacancy: Vacancy): MetaConfigItem[] => [
+  {
+    id: "department",
+    icon: BriefcaseBusiness,
+    label: "Department",
+    value: vacancy.category,
+  },
+  {
+    id: "employment",
+    icon: Clock8,
+    label: "Employment-time",
+    value: "Full time",
+  },
+  {
+    id: "posted",
+    icon: Calendar1,
+    label: "Posted",
+    value: formatDate(vacancy.postedAt),
+  },
+];

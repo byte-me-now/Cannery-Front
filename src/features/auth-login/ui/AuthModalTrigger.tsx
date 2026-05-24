@@ -1,7 +1,8 @@
 import { useAuthModalStore } from "src/features/auth-login/model/store.ts";
+import { useShallow } from "zustand/react/shallow";
 
 const AuthModalTrigger = () => {
-  const open = useAuthModalStore((state) => state.open);
+  const open = useAuthModalStore(useShallow((state) => state.open));
 
   return (
     <button
