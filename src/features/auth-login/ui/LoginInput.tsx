@@ -1,28 +1,24 @@
 import type { UseFormRegister } from "react-hook-form";
-import type { LoginFormFields } from "src/features/auth-login/model/types.ts";
+import type {
+  LoginFormFields,
+  FieldValues,
+} from "src/features/auth-login/model/types.ts";
 
 type LoginInputProps = {
-  name: "email" | "password";
-  type: string;
-  placeholder: string;
+  field: FieldValues;
   register: UseFormRegister<LoginFormFields>;
 };
 
-export const LoginInput = ({
-  name,
-  type,
-  placeholder,
-  register,
-}: LoginInputProps) => {
+export const LoginInput = ({ field, register }: LoginInputProps) => {
   return (
     <input
-      type={type}
-      {...register(name)}
+      type={field.type}
+      {...register(field.name)}
       required
       className={
         "bg-transparent border-muted border-[1px] rounded-[8px] py-[10px] px-[12px] text-body outline-none text-accent w-full focus:border-primary"
       }
-      placeholder={placeholder}
+      placeholder={field.placeholder}
     />
   );
 };

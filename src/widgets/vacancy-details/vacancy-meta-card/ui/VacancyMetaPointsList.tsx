@@ -1,4 +1,8 @@
-const VacancyMetaPointsList = ({ points }: { points: string | string[] }) => {
+interface VacancyMetaPointsListProps {
+  points: string | string[];
+}
+
+const VacancyMetaPointsList = ({ points }: VacancyMetaPointsListProps) => {
   return (
     <ul className={"list-disc list-inside"}>
       {typeof points === "string" ? (

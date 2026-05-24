@@ -1,22 +1,11 @@
 import { useParams } from "react-router-dom";
-import { vacancies } from "src/entities/vacancy/api/mock.ts";
 import { VacancyHero, VacancySections } from "src/widgets";
 import PageNotFound from "src/shared/ui/page-not-found/PageNotFound.tsx";
-import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
-import { useEffect } from "react";
+import { useSyncVacancy } from "src/entities/vacancy/lib/useSyncVacancy.ts";
 
 const VacancyDetails = () => {
   const { id } = useParams();
-  const { setVacancy, clearVacancy } = useVacancyStore();
-
-  const vacancy = vacancies.find((vacancy) => vacancy.id === id);
-
-  useEffect(() => {
-    if (vacancy) setVacancy(vacancy);
-    else clearVacancy();
-
-    return () => clearVacancy();
-  }, [vacancy, setVacancy, clearVacancy]);
+  const vacancy = useSyncVacancy(id);
 
   if (!vacancy) {
     return <PageNotFound />;

@@ -8,13 +8,7 @@ export const LoginFields = () => {
   return (
     <>
       {formFields.map((field) => (
-        <LoginInput
-          key={field.name}
-          name={field.name}
-          type={field.type}
-          placeholder={field.placeholder}
-          register={register}
-        />
+        <LoginInput key={field.name} field={field} register={register} />
       ))}
     </>
   );
