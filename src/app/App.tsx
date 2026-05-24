@@ -1,4 +1,4 @@
-import { Header } from "src/widgets/";
+import { Header, Footer } from "src/widgets/";
 import { Outlet } from "react-router-dom";
 import { AuthLogin } from "src/features/auth-login";
 import PageTransition from "src/shared/ui/page-transition/PageTransition.tsx";
@@ -13,6 +13,7 @@ const App = () => {
         </PageTransition>
       </main>
       <AuthLogin />
+      <Footer />
     </div>
   );
 };

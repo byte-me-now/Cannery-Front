@@ -6,7 +6,7 @@ const AuthModalTrigger = () => {
   return (
     <button
       className={
-        "text-accent text-body transition-all duration-200 hover:opacity-70"
+        "text-accent text-body transition-all duration-200 hover:opacity-70 outline-none"
       }
       onClick={open}
     >

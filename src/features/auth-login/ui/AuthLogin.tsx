@@ -6,9 +6,21 @@ import {
 } from "src/shared/config/animations.ts";
 import { X } from "lucide-react";
 import LoginForm from "src/features/auth-login/ui/LoginForm.tsx";
+import { useEffect } from "react";
 
 const AuthLogin = () => {
   const { isOpen, close } = useAuthModalStore();
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        close();
+      }
+    };
+
+    if (isOpen) window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isOpen, close]);
 
   return (
     <AnimatePresence>
