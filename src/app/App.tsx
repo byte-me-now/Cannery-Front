@@ -1,14 +1,20 @@
-import { Routes, Route } from "react-router-dom";
-import Layout from "src/shared/ui/layout/Layout.tsx";
-import HomePage from "src/pages/home-page/ui/HomePage.tsx";
+import { Header, Footer } from "src/widgets/";
+import { Outlet } from "react-router-dom";
+import { AuthLogin } from "src/features/auth-login";
+import PageTransition from "src/shared/ui/page-transition/PageTransition.tsx";
 
 const App = () => {
   return (
-    <Routes>
-      <Route path={"/"} element={<Layout />}>
-        <Route index element={<HomePage />} />
-      </Route>
-    </Routes>
+    <div className="min-h-screen flex flex-col bg-background">
+      <Header />
+      <main className={"flex-grow"}>
+        <PageTransition>
+          <Outlet />
+        </PageTransition>
+      </main>
+      <AuthLogin />
+      <Footer />
+    </div>
   );
 };
 

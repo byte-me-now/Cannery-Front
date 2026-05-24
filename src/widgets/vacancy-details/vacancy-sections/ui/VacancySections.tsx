@@ -1,0 +1,20 @@
+import VacancyMetaCard from "src/widgets/vacancy-details/vacancy-meta-card/ui/VacancyMetaCard.tsx";
+import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
+
+const VacancySections = () => {
+  const { vacancy } = useVacancyStore();
+
+  if (!vacancy) return null;
+
+  return (
+    <section
+      className={
+        "max-w-[1440px] mx-auto text-accent flex flex-col gap-20 mt-10"
+      }
+    >
+      <VacancyMetaCard />
+    </section>
+  );
+};
+
+export default VacancySections;
