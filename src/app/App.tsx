@@ -1,13 +1,16 @@
 import { Header } from "src/widgets/";
 import { Outlet } from "react-router-dom";
 import { AuthLogin } from "src/features/auth-login";
+import PageTransition from "src/shared/ui/page-transition/PageTransition.tsx";
 
 const App = () => {
   return (
-    <div>
+    <div className="min-h-screen bg-background">
       <Header />
       <main>
-        <Outlet />
+        <PageTransition>
+          <Outlet />
+        </PageTransition>
       </main>
       <AuthLogin />
     </div>
