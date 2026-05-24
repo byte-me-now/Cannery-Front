@@ -23,7 +23,7 @@
 
     // alias
     "baseUrl": ".",
-    "ignoreDeprecations": "5.6",
+    "ignoreDeprecations": "6.0",
     "paths": {
       "src/*": ["./src/*"]
     }
