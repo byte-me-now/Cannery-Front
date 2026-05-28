@@ -3,7 +3,7 @@ import { formatDate } from "src/shared/lib/date/formatDate.ts";
 
 export const mapVacancyDTOToVacancy = (dto: VacancyDTO): Vacancy => {
   return {
-    id: String(dto.id),
+    id: dto.id,
     title: dto.title,
     category: dto.department,
     location: dto.location,

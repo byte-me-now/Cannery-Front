@@ -6,7 +6,7 @@ export interface VacancyFullDescription {
 }
 
 export interface Vacancy {
-  id: string;
+  id: number;
   title: string;
   category: string;
   location: string;

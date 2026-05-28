@@ -1,8 +1,8 @@
 import type { Vacancy } from "src/entities/vacancy/model/types.ts";
 
-export const vacancies: Vacancy[] = [
+export const mockVacancies: Vacancy[] = [
   {
-    id: "1",
+    id: 1,
     title: "Production Manager",
     category: "Production",
     location: "Moscow, Russia",
@@ -32,7 +32,7 @@ export const vacancies: Vacancy[] = [
   },
 
   {
-    id: "2",
+    id: 2,
     title: "Logistics Coordinator",
     category: "Logistics",
     location: "Saint Petersburg, Russia",
@@ -58,7 +58,7 @@ export const vacancies: Vacancy[] = [
   },
 
   {
-    id: "3",
+    id: 3,
     title: "Quality Assurance Specialist",
     category: "Quality Control",
     location: "Kazan, Russia",
@@ -84,7 +84,7 @@ export const vacancies: Vacancy[] = [
   },
 
   {
-    id: "4",
+    id: 4,
     title: "Frontend Developer",
     category: "IT",
     location: "Remote",
@@ -114,7 +114,7 @@ export const vacancies: Vacancy[] = [
   },
 
   {
-    id: "5",
+    id: 5,
     title: "HR Manager",
     category: "Human Resources",
     location: "Ufa, Russia",
@@ -144,7 +144,7 @@ export const vacancies: Vacancy[] = [
   },
 
   {
-    id: "6",
+    id: 6,
     title: "Warehouse Operator",
     category: "Warehouse",
     location: "Novosibirsk, Russia",
@@ -170,7 +170,7 @@ export const vacancies: Vacancy[] = [
   },
 
   {
-    id: "7",
+    id: 7,
     title: "Marketing Specialist",
     category: "Marketing",
     location: "Yekaterinburg, Russia",
@@ -200,7 +200,7 @@ export const vacancies: Vacancy[] = [
   },
 
   {
-    id: "8",
+    id: 8,
     title: "Factory Electrician",
     category: "Maintenance",
     location: "Chelyabinsk, Russia",
@@ -226,7 +226,7 @@ export const vacancies: Vacancy[] = [
   },
 
   {
-    id: "9",
+    id: 9,
     title: "Accountant",
     category: "Accounting",
     location: "Samara, Russia",
@@ -256,7 +256,7 @@ export const vacancies: Vacancy[] = [
   },
 
   {
-    id: "10",
+    id: 10,
     title: "Supply Chain Analyst",
     category: "Supply Chain",
     location: "Nizhny Novgorod, Russia",

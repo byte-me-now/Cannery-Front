@@ -7,4 +7,4 @@ const getVacancies = async () => {
   return data.map(mapVacancyDTOToVacancy);
 };
 
-export default getVacancies();
+export default getVacancies;
