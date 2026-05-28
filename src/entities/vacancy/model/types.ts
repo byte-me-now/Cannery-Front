@@ -10,7 +10,20 @@ export interface Vacancy {
   title: string;
   category: string;
   location: string;
-  shortDescription: string;
   fullDescription: VacancyFullDescription;
+  postedAt: string;
+  employmentType?: string;
+}
+
+export interface VacancyDTO {
+  id: number;
+  title: string;
+  department: string;
+  location: string;
+  employmentType: string;
+  about: string;
+  responsibilities: string[];
+  requirements: string[];
+  offers: string[];
   postedAt: string;
 }

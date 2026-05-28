@@ -6,8 +6,6 @@ export const vacancies: Vacancy[] = [
     title: "Production Manager",
     category: "Production",
     location: "Moscow, Russia",
-    shortDescription:
-      "Lead factory operations and improve manufacturing efficiency.",
     fullDescription: {
       about:
         "We are looking for a strong production manager to oversee daily factory processes and maintain operational stability.",
@@ -38,8 +36,6 @@ export const vacancies: Vacancy[] = [
     title: "Logistics Coordinator",
     category: "Logistics",
     location: "Saint Petersburg, Russia",
-    shortDescription:
-      "Coordinate warehouse deliveries and transportation processes.",
     fullDescription: {
       about:
         "Join our logistics team and help optimize transportation routes and warehouse operations.",
@@ -66,8 +62,6 @@ export const vacancies: Vacancy[] = [
     title: "Quality Assurance Specialist",
     category: "Quality Control",
     location: "Kazan, Russia",
-    shortDescription:
-      "Ensure product quality and compliance with factory standards.",
     fullDescription: {
       about:
         "We need a specialist who will maintain high product quality standards across all production lines.",
@@ -94,8 +88,6 @@ export const vacancies: Vacancy[] = [
     title: "Frontend Developer",
     category: "IT",
     location: "Remote",
-    shortDescription:
-      "Develop internal tools and modern web interfaces for the company.",
     fullDescription: {
       about:
         "We are expanding our internal digital systems and looking for a frontend developer to join the team.",
@@ -126,8 +118,6 @@ export const vacancies: Vacancy[] = [
     title: "HR Manager",
     category: "Human Resources",
     location: "Ufa, Russia",
-    shortDescription:
-      "Help manage hiring processes and employee communication.",
     fullDescription: {
       about:
         "We are searching for an HR manager who can improve hiring efficiency and employee engagement.",
@@ -158,7 +148,6 @@ export const vacancies: Vacancy[] = [
     title: "Warehouse Operator",
     category: "Warehouse",
     location: "Novosibirsk, Russia",
-    shortDescription: "Handle inventory operations and warehouse organization.",
     fullDescription: {
       about:
         "We are looking for a warehouse operator to maintain inventory accuracy and organization.",
@@ -185,8 +174,6 @@ export const vacancies: Vacancy[] = [
     title: "Marketing Specialist",
     category: "Marketing",
     location: "Yekaterinburg, Russia",
-    shortDescription:
-      "Promote the company brand and improve online visibility.",
     fullDescription: {
       about:
         "We are growing our online presence and need a marketing specialist to support digital campaigns.",
@@ -217,7 +204,6 @@ export const vacancies: Vacancy[] = [
     title: "Factory Electrician",
     category: "Maintenance",
     location: "Chelyabinsk, Russia",
-    shortDescription: "Maintain electrical systems and factory equipment.",
     fullDescription: {
       about:
         "We are seeking an experienced electrician to ensure stable operation of factory systems.",
@@ -244,8 +230,6 @@ export const vacancies: Vacancy[] = [
     title: "Accountant",
     category: "Accounting",
     location: "Samara, Russia",
-    shortDescription:
-      "Manage financial records and support accounting operations.",
     fullDescription: {
       about:
         "We are looking for a detail-oriented accountant to manage financial reporting and documentation.",
@@ -276,8 +260,6 @@ export const vacancies: Vacancy[] = [
     title: "Supply Chain Analyst",
     category: "Supply Chain",
     location: "Nizhny Novgorod, Russia",
-    shortDescription:
-      "Analyze supply chain performance and optimize processes.",
     fullDescription: {
       about:
         "Join our supply chain department to improve operational efficiency and supplier coordination.",
