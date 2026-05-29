@@ -1,5 +1,5 @@
 import { create, type StateCreator, type StoreApi } from "zustand";
-import type { Vacancy } from "src/entities/vacancy/model/types.ts";
+import type { Vacancy, Vacancies } from "src/entities/vacancy/model/types.ts";
 import type { ApiError } from "src/entities/vacancy/api/types.ts";
 import {
   fetchVacancyById,
@@ -9,7 +9,7 @@ import {
 export type VacancySetState = StoreApi<IVacancyState>["setState"];
 
 interface IVacancies {
-  vacancies: Vacancy[];
+  vacancies: Vacancies[];
   isLoadingList: boolean;
   listError: ApiError | null;
 }

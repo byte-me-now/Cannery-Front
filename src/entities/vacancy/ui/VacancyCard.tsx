@@ -1,8 +1,8 @@
 import { Link } from "react-router";
-import type { Vacancy } from "src/entities/vacancy/model/types.ts";
+import type { Vacancies } from "src/entities/vacancy/model/types.ts";
 
 interface VacancyCardProps {
-  vacancy: Vacancy;
+  vacancy: Vacancies;
 }
 
 const VacancyCard = ({ vacancy }: VacancyCardProps) => {
@@ -14,7 +14,7 @@ const VacancyCard = ({ vacancy }: VacancyCardProps) => {
         "bg-surface block w-[75%]  py-4 mx-auto border border-transparent hover:border-primary hover:scale-[1.05] transition-all cursor-pointer duration-200 border-solid rounded-2xl "
       }
     >
-      <p className={"text-body text-zinc-200"}>{vacancy.category}</p>
+      <p className={"text-body text-zinc-200"}>{vacancy.department}</p>
       <h2 className={"text-h2 text-zinc-100"}>{vacancy.title}</h2>
       <p className={" text-zinc-400 mt-5"}>{vacancy.location}</p>
     </Link>

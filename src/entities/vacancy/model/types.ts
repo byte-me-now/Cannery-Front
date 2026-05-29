@@ -5,10 +5,11 @@ export interface VacancyFullDescription {
   weOffer: string[];
 }
 
+// TODO поменять employmentType
 export interface Vacancy {
   id: number;
   title: string;
-  category: string;
+  department: string;
   location: string;
   fullDescription: VacancyFullDescription;
   postedAt: string;
@@ -26,4 +27,11 @@ export interface VacancyDTO {
   requirements: string[];
   offers: string[];
   postedAt: string;
+}
+
+export interface Vacancies {
+  id: number;
+  title: string;
+  department: string;
+  location: string;
 }

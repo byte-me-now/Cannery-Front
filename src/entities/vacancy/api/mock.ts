@@ -4,7 +4,7 @@ export const mockVacancies: Vacancy[] = [
   {
     id: 1,
     title: "Production Manager",
-    category: "Production",
+    department: "Production",
     location: "Moscow, Russia",
     fullDescription: {
       about:
@@ -34,7 +34,7 @@ export const mockVacancies: Vacancy[] = [
   {
     id: 2,
     title: "Logistics Coordinator",
-    category: "Logistics",
+    department: "Logistics",
     location: "Saint Petersburg, Russia",
     fullDescription: {
       about:
@@ -60,7 +60,7 @@ export const mockVacancies: Vacancy[] = [
   {
     id: 3,
     title: "Quality Assurance Specialist",
-    category: "Quality Control",
+    department: "Quality Control",
     location: "Kazan, Russia",
     fullDescription: {
       about:
@@ -86,7 +86,7 @@ export const mockVacancies: Vacancy[] = [
   {
     id: 4,
     title: "Frontend Developer",
-    category: "IT",
+    department: "IT",
     location: "Remote",
     fullDescription: {
       about:
@@ -116,7 +116,7 @@ export const mockVacancies: Vacancy[] = [
   {
     id: 5,
     title: "HR Manager",
-    category: "Human Resources",
+    department: "Human Resources",
     location: "Ufa, Russia",
     fullDescription: {
       about:
@@ -146,7 +146,7 @@ export const mockVacancies: Vacancy[] = [
   {
     id: 6,
     title: "Warehouse Operator",
-    category: "Warehouse",
+    department: "Warehouse",
     location: "Novosibirsk, Russia",
     fullDescription: {
       about:
@@ -172,7 +172,7 @@ export const mockVacancies: Vacancy[] = [
   {
     id: 7,
     title: "Marketing Specialist",
-    category: "Marketing",
+    department: "Marketing",
     location: "Yekaterinburg, Russia",
     fullDescription: {
       about:
@@ -202,7 +202,7 @@ export const mockVacancies: Vacancy[] = [
   {
     id: 8,
     title: "Factory Electrician",
-    category: "Maintenance",
+    department: "Maintenance",
     location: "Chelyabinsk, Russia",
     fullDescription: {
       about:
@@ -228,7 +228,7 @@ export const mockVacancies: Vacancy[] = [
   {
     id: 9,
     title: "Accountant",
-    category: "Accounting",
+    department: "Accounting",
     location: "Samara, Russia",
     fullDescription: {
       about:
@@ -258,7 +258,7 @@ export const mockVacancies: Vacancy[] = [
   {
     id: 10,
     title: "Supply Chain Analyst",
-    category: "Supply Chain",
+    department: "Supply Chain",
     location: "Nizhny Novgorod, Russia",
     fullDescription: {
       about:
