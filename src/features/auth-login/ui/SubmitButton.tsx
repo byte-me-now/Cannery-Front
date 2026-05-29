@@ -11,7 +11,7 @@ export const SubmitButton = ({ isSubmitting }: SubmitButtonProps) => {
       className="w-full h-8 bg-primary text-accent text-center flex items-center justify-center rounded-[8px]"
       disabled={isSubmitting}
     >
-      {isSubmitting ? <Spinner visible={isSubmitting} /> : "Sign in"}
+      {isSubmitting ? <Spinner visible={isSubmitting} size={20} /> : "Sign in"}
     </button>
   );
 };

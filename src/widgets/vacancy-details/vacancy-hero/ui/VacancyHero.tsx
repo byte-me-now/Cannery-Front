@@ -4,9 +4,9 @@ import VacancyGeneralInfo from "src/widgets/vacancy-details/vacancy-hero/ui/Vaca
 import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
 
 const VacancyHero = () => {
-  const { vacancy } = useVacancyStore();
+  const { currentVacancy } = useVacancyStore();
 
-  if (!vacancy) return null;
+  if (!currentVacancy) return null;
 
   return (
     <section className={"max-w-[1440px] mx-auto"}>

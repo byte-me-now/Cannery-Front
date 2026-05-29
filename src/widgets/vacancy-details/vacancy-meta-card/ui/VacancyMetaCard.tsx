@@ -5,9 +5,9 @@ import { VacancyMetaRow } from "src/widgets/vacancy-details/vacancy-meta-card/ui
 import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
 
 export const VacancyMetaCard = () => {
-  const { vacancy } = useVacancyStore();
+  const { currentVacancy } = useVacancyStore();
 
-  if (!vacancy) return null;
+  if (!currentVacancy) return null;
 
   return (
     <>
@@ -17,7 +17,7 @@ export const VacancyMetaCard = () => {
           <VacancyMetaRow
             icon={item.icon}
             label={item.label}
-            points={vacancy.fullDescription[item.value]}
+            points={currentVacancy.fullDescription[item.value]}
           />
         </Fragment>
       ))}

@@ -28,6 +28,7 @@ export const mockVacancies: Vacancy[] = [
         "Modern production facilities",
       ],
     },
+    employmentType: "Full time",
     postedAt: "2026-05-20",
   },
 
@@ -36,6 +37,7 @@ export const mockVacancies: Vacancy[] = [
     title: "Logistics Coordinator",
     department: "Logistics",
     location: "Saint Petersburg, Russia",
+    employmentType: "Full time",
     fullDescription: {
       about:
         "Join our logistics team and help optimize transportation routes and warehouse operations.",
@@ -62,6 +64,7 @@ export const mockVacancies: Vacancy[] = [
     title: "Quality Assurance Specialist",
     department: "Quality Control",
     location: "Kazan, Russia",
+    employmentType: "Full time",
     fullDescription: {
       about:
         "We need a specialist who will maintain high product quality standards across all production lines.",
@@ -86,6 +89,7 @@ export const mockVacancies: Vacancy[] = [
   {
     id: 4,
     title: "Frontend Developer",
+    employmentType: "Full time",
     department: "IT",
     location: "Remote",
     fullDescription: {
@@ -118,6 +122,7 @@ export const mockVacancies: Vacancy[] = [
     title: "HR Manager",
     department: "Human Resources",
     location: "Ufa, Russia",
+    employmentType: "Full time",
     fullDescription: {
       about:
         "We are searching for an HR manager who can improve hiring efficiency and employee engagement.",
@@ -148,6 +153,7 @@ export const mockVacancies: Vacancy[] = [
     title: "Warehouse Operator",
     department: "Warehouse",
     location: "Novosibirsk, Russia",
+    employmentType: "Full time",
     fullDescription: {
       about:
         "We are looking for a warehouse operator to maintain inventory accuracy and organization.",
@@ -174,6 +180,7 @@ export const mockVacancies: Vacancy[] = [
     title: "Marketing Specialist",
     department: "Marketing",
     location: "Yekaterinburg, Russia",
+    employmentType: "Full time",
     fullDescription: {
       about:
         "We are growing our online presence and need a marketing specialist to support digital campaigns.",
@@ -204,6 +211,7 @@ export const mockVacancies: Vacancy[] = [
     title: "Factory Electrician",
     department: "Maintenance",
     location: "Chelyabinsk, Russia",
+    employmentType: "Full time",
     fullDescription: {
       about:
         "We are seeking an experienced electrician to ensure stable operation of factory systems.",
@@ -230,6 +238,7 @@ export const mockVacancies: Vacancy[] = [
     title: "Accountant",
     department: "Accounting",
     location: "Samara, Russia",
+    employmentType: "Full time",
     fullDescription: {
       about:
         "We are looking for a detail-oriented accountant to manage financial reporting and documentation.",
@@ -260,6 +269,7 @@ export const mockVacancies: Vacancy[] = [
     title: "Supply Chain Analyst",
     department: "Supply Chain",
     location: "Nizhny Novgorod, Russia",
+    employmentType: "Full time",
     fullDescription: {
       about:
         "Join our supply chain department to improve operational efficiency and supplier coordination.",

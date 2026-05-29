@@ -13,7 +13,7 @@ export interface Vacancy {
   location: string;
   fullDescription: VacancyFullDescription;
   postedAt: string;
-  employmentType?: string;
+  employmentType: string;
 }
 
 export interface VacancyDTO {

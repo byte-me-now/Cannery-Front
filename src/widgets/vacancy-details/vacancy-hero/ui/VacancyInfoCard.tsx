@@ -4,10 +4,10 @@ import { getVacancyMetaConfig } from "src/widgets/vacancy-details/vacancy-hero/l
 import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
 
 const VacancyInfoCard = () => {
-  const { vacancy } = useVacancyStore();
-  if (!vacancy) return null;
+  const { currentVacancy } = useVacancyStore();
+  if (!currentVacancy) return null;
 
-  const metaItems = getVacancyMetaConfig(vacancy);
+  const metaItems = getVacancyMetaConfig(currentVacancy);
 
   return (
     <div

@@ -2,9 +2,9 @@ import { ArrowUpRight, MapPin } from "lucide-react";
 import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
 
 const VacancyGeneralInfo = () => {
-  const { vacancy } = useVacancyStore();
+  const { currentVacancy } = useVacancyStore();
 
-  if (!vacancy) return null;
+  if (!currentVacancy) return null;
 
   return (
     <div className={"space-y-5"}>
@@ -13,11 +13,11 @@ const VacancyGeneralInfo = () => {
           "bg-transparent border border-white/50 border-solid p-2 text-accent font-semibold text-sm inline-block rounded-2xl uppercase"
         }
       >
-        {vacancy.category}
+        {currentVacancy.department}
       </p>
-      <h1 className={"text-accent text-h1"}>{vacancy.title}</h1>
+      <h1 className={"text-accent text-h1"}>{currentVacancy.title}</h1>
       <p className={"text-accent flex items-center gap-3 text-body"}>
-        <MapPin /> {vacancy.location}
+        <MapPin /> {currentVacancy.location}
       </p>
       <button
         className={

@@ -1,18 +1,29 @@
 import { useEffect } from "react";
 import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
-import { mockVacancies } from "src/entities/vacancy/api/mock.ts";
+import { useShallow } from "zustand/react/shallow";
 
-export const useSyncVacancy = (id?: string) => {
-  const vacancy = mockVacancies.find((vacancy) => vacancy.id === id);
-
-  const { setVacancy, clearVacancy } = useVacancyStore();
+export const useSyncVacancy = (id: string) => {
+  const {
+    currentVacancy,
+    isLoadingCurrent,
+    currentError,
+    fetchVacancyById,
+    clearCurrentVacancy,
+  } = useVacancyStore(
+    useShallow((state) => ({
+      currentVacancy: state.currentVacancy,
+      isLoadingCurrent: state.isLoadingCurrent,
+      currentError: state.currentError,
+      fetchVacancyById: state.fetchVacancyById,
+      clearCurrentVacancy: state.clearCurrentVacancy,
+    })),
+  );
 
   useEffect(() => {
-    if (vacancy) setVacancy(vacancy);
-    else clearVacancy();
+    fetchVacancyById(Number(id));
 
-    return () => clearVacancy();
-  }, [vacancy, setVacancy, clearVacancy]);
+    return () => clearCurrentVacancy();
+  }, [id, fetchVacancyById, clearCurrentVacancy]);
 
-  return vacancy;
+  return { currentVacancy, isLoadingCurrent, currentError, fetchVacancyById };
 };
