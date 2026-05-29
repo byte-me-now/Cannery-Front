@@ -1,6 +1,6 @@
 // import { mockVacancies } from "src/entities/vacancy/api/mock.ts";
 import VacancyCard from "src/entities/vacancy/ui/VacancyCard.tsx";
-import VacancyCardSkeleton from "src/entities/vacancy/ui/VacancyCardSkeleton";
+import VacancyCardSkeletonList from "src/entities/vacancy/ui/skeleton/VacancyCardSkeletonList.tsx";
 import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
 import { useEffect } from "react";
 import { useShallow } from "zustand/react/shallow";
@@ -20,7 +20,7 @@ const VacanciesList = () => {
 
   useEffect(() => {
     fetchVacancies();
-  }, []);
+  }, [fetchVacancies]);
 
   return (
     <section
@@ -28,14 +28,12 @@ const VacanciesList = () => {
         "max-w-[1440px] mt-36 py-5  mx-auto text-center space-y-8 overflow-x-hidden"
       }
     >
-      {isLoadingList &&
-        Array.from({ length: 5 }).map((_, i) => (
-          <VacancyCardSkeleton key={i} />
-        ))}
+      {isLoadingList && <VacancyCardSkeletonList />}
       {listError && <ErrorMessage error={listError} onRetry={fetchVacancies} />}
       {!isLoadingList && !listError && vacancies.length === 0 && <EmptyState />}
+
       {vacancies.map((vacancy) => (
-        <VacancyCard vacancy={vacancy} />
+        <VacancyCard vacancy={vacancy} key={vacancy.id} />
       ))}
     </section>
   );

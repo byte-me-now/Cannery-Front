@@ -20,6 +20,8 @@ export const useSyncVacancy = (id: string) => {
   );
 
   useEffect(() => {
+    if (!id) return;
+
     fetchVacancyById(Number(id));
 
     return () => clearCurrentVacancy();

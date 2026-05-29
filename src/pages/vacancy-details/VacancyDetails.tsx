@@ -7,8 +7,11 @@ import ErrorMessage from "src/shared/ui/error-message/ErrorMessage.tsx";
 
 const VacancyDetails = () => {
   const { id } = useParams<{ id: string }>();
+
   const { currentVacancy, isLoadingCurrent, currentError, fetchVacancyById } =
-    useSyncVacancy(id!);
+    useSyncVacancy(id ?? "");
+
+  const handleRetry = () => fetchVacancyById(Number(id));
 
   if (isLoadingCurrent) {
     return <Spinner visible={isLoadingCurrent} />;
@@ -19,12 +22,7 @@ const VacancyDetails = () => {
   }
 
   if (currentError) {
-    return (
-      <ErrorMessage
-        error={currentError}
-        onRetry={() => fetchVacancyById(Number(id))}
-      />
-    );
+    return <ErrorMessage error={currentError} onRetry={handleRetry} />;
   }
 
   if (!currentVacancy) {
