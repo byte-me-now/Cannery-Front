@@ -12,7 +12,7 @@ const VacancyInfoCard = () => {
   return (
     <div
       className={
-        "bg-surface text-accent flex flex-col justify-between rounded-2xl p-5 w-full max-w-[320px]"
+        "bg-surface text-accent flex flex-col justify-between rounded-2xl p-5 w-full max-w-[200px] md:max-w-[320px]"
       }
     >
       {metaItems.map((item) => (

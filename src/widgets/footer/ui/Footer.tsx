@@ -1,9 +1,9 @@
-import Logo from "src/shared/assets/icons/logo-portalCode.svg";
+import { Logo } from "src/shared/assets/icons/index";
 import { LinkedIn, Telegram } from "src/shared/assets/icons/";
 
 const Footer = () => {
   return (
-    <footer className={"backdrop-blur-xl z-50 bg-surface/70 py-7 px-3 mt-10"}>
+    <footer className={"backdrop-blur-xl z-50 bg-surface/70 py-7 px-8 mt-10"}>
       <div
         className={
           "max-w-[1440px] mx-auto flex justify-center items-center w-full flex-col"

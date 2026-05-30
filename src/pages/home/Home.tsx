@@ -2,7 +2,7 @@ import { VacanciesList, HomeHero } from "src/widgets";
 
 const Home = () => {
   return (
-    <div className={"px-3 mx-auto"}>
+    <div className={"px-8 mx-auto"}>
       <HomeHero />
 
       <VacanciesList />

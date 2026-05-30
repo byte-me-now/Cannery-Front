@@ -16,7 +16,7 @@ const VacancySortButtons = () => {
         <button
           key={field}
           onClick={() => setSortField(field)}
-          className={`${sortField === field ? "bg-primary" : "bg-surface"} text-accent p-3 rounded-2xl flex gap-3 transition-all duration-200 items-center hover:opacity-70`}
+          className={`${sortField === field ? "bg-primary" : "bg-surface"} text-[12px] sm:text-[1rem] text-accent p-3 rounded-2xl flex gap-3 transition-all duration-200 items-center hover:opacity-70`}
         >
           {icon} {label}
         </button>
