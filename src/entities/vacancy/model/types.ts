@@ -32,5 +32,15 @@ export interface Vacancies {
   id: number;
   title: string;
   department: string;
+  postedAt: string;
   location: string;
+}
+
+export interface VacanciesDTO {
+  id: number;
+  title: string;
+  department: string;
+  location: string;
+  postedAt: string;
+  employmentType: string;
 }

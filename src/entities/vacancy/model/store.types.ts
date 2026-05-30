@@ -3,6 +3,8 @@ import type { Vacancies, Vacancy } from "src/entities/vacancy/model/types.ts";
 import type { ApiError } from "src/entities/vacancy/api/types.ts";
 
 export type VacancySetState = StoreApi<IVacancyState>["setState"];
+export type SortField = "relevance" | "date" | "alphabet";
+export type SortDirection = "ASC" | "DESC";
 
 export interface IVacancies {
   vacancies: Vacancies[];
@@ -23,4 +25,14 @@ interface IActions {
   setVacancy: (vacancy: Vacancy) => void;
 }
 
-export interface IVacancyState extends IVacancies, IVacancy, IActions {}
+export interface IVacancySort {
+  sortField: SortField;
+  sortDirection: SortDirection;
+}
+
+interface IVacancySortActions {
+  setSortField: (field: SortField) => void;
+}
+
+export interface IVacancyState
+  extends IVacancies, IVacancy, IActions, IVacancySort, IVacancySortActions {}

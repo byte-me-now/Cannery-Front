@@ -26,13 +26,13 @@ const Modal = ({ isOpen, close, children }: ModalProps) => {
             {...overlayAnimation}
           >
             <motion.div
-              className="w-full max-w-md rounded-2xl border border-white/10 bg-surface px-6 py-3 relative"
+              className="w-full max-w-md rounded-2xl border border-white/10 bg-surface p-6 relative"
               onClick={(e) => e.stopPropagation()}
               {...modalAnimation}
             >
               <button
                 onClick={close}
-                className={"text-accent absolute right-3 top-1"}
+                className={"text-accent absolute right-3 top-3"}
               >
                 <X />
               </button>

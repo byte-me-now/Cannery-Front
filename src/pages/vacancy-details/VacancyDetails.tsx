@@ -30,7 +30,7 @@ const VacancyDetails = () => {
   }
 
   return (
-    <div className={"px-3 mx-auto"}>
+    <div className={"px-8 mx-auto"}>
       <VacancyHero />
       <VacancySections />
     </div>
