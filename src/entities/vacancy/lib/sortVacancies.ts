@@ -1,20 +1,8 @@
-import type { Vacancies } from "src/entities/vacancy/model/types.ts";
-import type {
-  SortDirection,
-  SortField,
-} from "src/entities/vacancy/model/store.types.ts";
+import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
 
-interface ISortVacancies {
-  vacancies: Vacancies[];
-  sortField: SortField;
-  sortDirection: SortDirection;
-}
+export const sortVacancies = () => {
+  const { vacancies, sortField, sortDirection } = useVacancyStore.getState();
 
-export const sortVacancies = ({
-  vacancies,
-  sortField,
-  sortDirection,
-}: ISortVacancies) => {
   if (sortField === "relevance") return vacancies;
 
   return [...vacancies].sort((a, b) => {

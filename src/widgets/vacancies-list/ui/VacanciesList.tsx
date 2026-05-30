@@ -10,28 +10,27 @@ import { VacancySort } from "src/features/vacancy-sort";
 import { sortVacancies } from "src/entities/vacancy/lib/sortVacancies.ts";
 
 const VacanciesList = () => {
-  const {
+  const [
     fetchVacancies,
     vacancies,
     isLoadingList,
     listError,
     sortField,
     sortDirection,
-  } = useVacancyStore(
-    useShallow((state) => ({
-      fetchVacancies: state.fetchVacancies,
-      vacancies: state.vacancies,
-      isLoadingList: state.isLoadingList,
-      listError: state.listError,
-      sortField: state.sortField,
-      sortDirection: state.sortDirection,
-    })),
+  ] = useVacancyStore(
+    useShallow((state) => [
+      state.fetchVacancies,
+      state.vacancies,
+      state.isLoadingList,
+      state.listError,
+      state.sortField,
+      state.sortDirection,
+    ]),
   );
 
-  const sortedVacancies = useMemo(
-    () => sortVacancies({ vacancies, sortField, sortDirection }),
-    [vacancies, sortField, sortDirection],
-  );
+  const sortedVacancies = useMemo(() => {
+    return sortVacancies();
+  }, [vacancies, sortField, sortDirection]);
 
   useEffect(() => {
     fetchVacancies();
@@ -47,11 +46,14 @@ const VacanciesList = () => {
       {listError && <ErrorMessage error={listError} onRetry={fetchVacancies} />}
       {!isLoadingList && !listError && vacancies.length === 0 && <EmptyState />}
 
-      <VacancySort />
-
-      {sortedVacancies.map((vacancy) => (
-        <VacancyCard vacancy={vacancy} key={vacancy.id} />
-      ))}
+      {!isLoadingList && !listError && vacancies.length > 0 && (
+        <>
+          <VacancySort />
+          {sortedVacancies.map((vacancy) => (
+            <VacancyCard vacancy={vacancy} key={vacancy.id} />
+          ))}
+        </>
+      )}
     </section>
   );
 };
