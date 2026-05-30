@@ -1,7 +1,6 @@
 import { Logo } from "src/shared/assets/icons/index";
 import { AuthModalTrigger } from "src/features/auth-login";
-import UkraineFlag from "src/shared/assets/icons/flags/ukraine.svg";
-
+import DropdownFlags from "src/widgets/header/ui/DropdownFlags.tsx";
 const Header = () => {
   return (
     <header
@@ -13,9 +12,7 @@ const Header = () => {
         </a>
 
         <div className={"flex items-center gap-3"}>
-          <button>
-            <UkraineFlag className={"w-[30px] h-[30px]"} />
-          </button>
+          <DropdownFlags />
           <AuthModalTrigger />
         </div>
       </div>
