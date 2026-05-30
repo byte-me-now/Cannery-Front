@@ -2,12 +2,30 @@ import { useParams } from "react-router-dom";
 import { VacancyHero, VacancySections } from "src/widgets";
 import PageNotFound from "src/shared/ui/page-not-found/PageNotFound.tsx";
 import { useSyncVacancy } from "src/entities/vacancy/lib/useSyncVacancy.ts";
+import Spinner from "src/shared/ui/spinner/Spinner.tsx";
+import ErrorMessage from "src/shared/ui/error-message/ErrorMessage.tsx";
 
 const VacancyDetails = () => {
-  const { id } = useParams();
-  const vacancy = useSyncVacancy(id);
+  const { id } = useParams<{ id: string }>();
 
-  if (!vacancy) {
+  const { currentVacancy, isLoadingCurrent, currentError, fetchVacancyById } =
+    useSyncVacancy(id ?? "");
+
+  const handleRetry = () => fetchVacancyById(Number(id));
+
+  if (isLoadingCurrent) {
+    return <Spinner visible={isLoadingCurrent} />;
+  }
+
+  if (currentError?.code === "NOT_FOUND") {
+    return <PageNotFound />;
+  }
+
+  if (currentError) {
+    return <ErrorMessage error={currentError} onRetry={handleRetry} />;
+  }
+
+  if (!currentVacancy) {
     return <PageNotFound />;
   }
 

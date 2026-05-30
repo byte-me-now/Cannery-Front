@@ -19,13 +19,13 @@ export const getVacancyMetaConfig = (vacancy: Vacancy): MetaConfigItem[] => [
     id: "department",
     icon: BriefcaseBusiness,
     label: "Department",
-    value: vacancy.category,
+    value: vacancy.department,
   },
   {
     id: "employment",
     icon: Clock8,
     label: "Employment-time",
-    value: "Full time",
+    value: vacancy.employmentType,
   },
   {
     id: "posted",

@@ -1,13 +1,13 @@
 import type { LucideIcon } from "lucide-react";
 import { List, User, Star, BookText } from "lucide-react";
 
-interface vacancyMetaField {
+export interface VacancyMetaField {
   icon: LucideIcon;
   label: "Responsibilities" | "Requirements" | "We offer" | "About the role";
   value: "responsibilities" | "requirements" | "weOffer" | "about";
 }
 
-export const vacancyMeta: vacancyMetaField[] = [
+export const vacancyMeta: VacancyMetaField[] = [
   {
     icon: BookText,
     label: "About the role",

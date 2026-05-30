@@ -2,9 +2,9 @@ import VacancyMetaCard from "src/widgets/vacancy-details/vacancy-meta-card/ui/Va
 import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
 
 const VacancySections = () => {
-  const { vacancy } = useVacancyStore();
+  const { currentVacancy } = useVacancyStore();
 
-  if (!vacancy) return null;
+  if (!currentVacancy) return null;
 
   return (
     <section
