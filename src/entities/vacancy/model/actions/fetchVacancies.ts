@@ -1,10 +1,8 @@
 import { getVacancies } from "src/entities/vacancy/api";
 import type { ApiError } from "src/entities/vacancy/api/types.ts";
-import type { VacancySetState } from "src/entities/vacancy/model/store.ts";
+import type { VacancySetState } from "src/entities/vacancy/model/store.types.ts";
 import { mockVacancies } from "src/entities/vacancy/api/mock.ts";
-
-// TODO проверить тип енв
-const USE_MOCKS = import.meta.env.VITE_USE_MOCKS === "true";
+import { USE_MOCKS } from "src/shared/config/env.ts";
 
 const fetchVacancies = async (set: VacancySetState) => {
   set({ isLoadingList: true, listError: null });

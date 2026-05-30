@@ -1,9 +1,8 @@
-import type { VacancySetState } from "src/entities/vacancy/model/store.ts";
+import type { VacancySetState } from "src/entities/vacancy/model/store.types.ts";
 import { getVacancyById } from "src/entities/vacancy/api";
 import type { ApiError } from "src/entities/vacancy/api/types.ts";
 import { mockVacancies } from "src/entities/vacancy/api/mock.ts";
-
-const USE_MOCKS = import.meta.env.VITE_USE_MOCKS === "true";
+import { USE_MOCKS } from "src/shared/config/env.ts";
 
 const fetchVacancyById = async (set: VacancySetState, id: number) => {
   set({ isLoadingCurrent: true, currentError: null });

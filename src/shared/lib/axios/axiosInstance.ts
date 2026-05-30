@@ -3,9 +3,10 @@ import type {
   ApiError,
   ApiErrorResponse,
 } from "src/entities/vacancy/api/types.ts";
+import { API_URL } from "src/shared/config/env.ts";
 
 export const axiosInstance = axios.create({
-  baseURL: import.meta.env.VITE_API_URL,
+  baseURL: API_URL,
 });
 
 axiosInstance.interceptors.response.use(

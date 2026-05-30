@@ -5,7 +5,6 @@ export interface VacancyFullDescription {
   weOffer: string[];
 }
 
-// TODO поменять employmentType
 export interface Vacancy {
   id: number;
   title: string;
