@@ -1,9 +1,4 @@
-import type {
-  Vacancies,
-  VacanciesDTO,
-  Vacancy,
-  VacancyDTO,
-} from "src/entities/vacancy/model/types.ts";
+import type { Vacancy, VacancyDTO } from "src/entities/vacancy/model/types.ts";
 import { formatDate } from "src/shared/lib/date/formatDate.ts";
 
 export const mapVacancyDTOToVacancy = (dto: VacancyDTO): Vacancy => {
@@ -19,13 +14,6 @@ export const mapVacancyDTOToVacancy = (dto: VacancyDTO): Vacancy => {
       requirements: dto.requirements,
       weOffer: dto.offers,
     },
-    postedAt: formatDate(dto.postedAt),
-  };
-};
-
-export const mapVacanciesDTOTOVacancies = (dto: VacanciesDTO): Vacancies => {
-  return {
-    ...dto,
     postedAt: formatDate(dto.postedAt),
   };
 };

@@ -5,6 +5,7 @@ import { Toaster } from "react-hot-toast";
 import "./styles/index.css";
 
 import "./lib/sentry.ts";
+import "src/shared/i18n/index.ts";
 import AppRouter from "src/app/providers/router/ui/AppRouter.tsx";
 
 createRoot(document.getElementById("root")!).render(

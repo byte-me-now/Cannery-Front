@@ -1,8 +1,10 @@
 import { useAuthModalStore } from "src/features/auth-login/model/store.ts";
 import { useShallow } from "zustand/react/shallow";
+import { useTranslation } from "react-i18next";
 
 const AuthModalTrigger = () => {
   const open = useAuthModalStore(useShallow((state) => state.open));
+  const { t } = useTranslation();
 
   return (
     <button
@@ -11,7 +13,7 @@ const AuthModalTrigger = () => {
       }
       onClick={open}
     >
-      Sign in
+      {t("header.sign-in")}
     </button>
   );
 };

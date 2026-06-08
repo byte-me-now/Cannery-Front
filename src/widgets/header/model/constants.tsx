@@ -6,17 +6,17 @@ import {
 
 export const FLAG_ITEMS = [
   {
-    key: "ukraine",
+    key: "uk",
     flag: <UkraineFlag className="w-[20px] h-[20px]" />,
     label: "Ukraine",
   },
   {
-    key: "russia",
+    key: "ru",
     flag: <RussiaFlag className="w-[20px] h-[20px]" />,
     label: "Russia",
   },
   {
-    key: "usa",
+    key: "en",
     flag: <AmericanFlag className="w-[20px] h-[20px]" />,
     label: "English",
   },
