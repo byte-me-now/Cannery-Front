@@ -23,5 +23,18 @@
   },
   "toast-errors": {
     "UNAUTHORIZED": "Invalid credentials"
+  },
+  "vacancy-hero": {
+    "back-button": "Back to all vacancies",
+    "department": "Department",
+    "employment-time": "Employment-time",
+    "posted": "Posted",
+    "salary": "Salary"
+  },
+  "vacancy-sections": {
+    "about": "About the role",
+    "responsibilities": "Responsibilities",
+    "requirements": "Requirements",
+    "weOffer": "We offer"
   }
 }

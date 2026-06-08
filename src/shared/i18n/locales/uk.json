@@ -23,5 +23,18 @@
   },
   "toast-errors": {
     "UNAUTHORIZED": "Неправильні облікові дані"
+  },
+  "vacancy-hero": {
+    "back-button": "Повернутися до всіх вакансій",
+    "department": "Відділ",
+    "employment-time": "Робочий час",
+    "posted": "Опубліковано",
+    "salary": "Заробітна платня"
+  },
+  "vacancy-sections": {
+    "about": "Ми пропонуємо",
+    "responsibilities": "Обов'язки",
+    "requirements": "Вимоги",
+    "weOffer": "Ми пропонуємо"
   }
 }

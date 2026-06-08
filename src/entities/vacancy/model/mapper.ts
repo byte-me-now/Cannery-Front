@@ -14,6 +14,8 @@ export const mapVacancyDTOToVacancy = (dto: VacancyDTO): Vacancy => {
       requirements: dto.requirements,
       weOffer: dto.offers,
     },
+    salaryMin: dto.salaryMin,
+    salaryMax: dto.salaryMax,
     postedAt: formatDate(dto.postedAt),
   };
 };

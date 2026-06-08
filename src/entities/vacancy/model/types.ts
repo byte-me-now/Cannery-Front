@@ -13,6 +13,8 @@ export interface Vacancy {
   fullDescription: VacancyFullDescription;
   postedAt: string;
   employmentType: string;
+  salaryMin: string;
+  salaryMax: string;
 }
 
 export interface VacancyDTO {
@@ -26,6 +28,8 @@ export interface VacancyDTO {
   requirements: string[];
   offers: string[];
   postedAt: string;
+  salaryMin: string;
+  salaryMax: string;
 }
 
 export interface Vacancies {
@@ -34,4 +38,6 @@ export interface Vacancies {
   department: string;
   postedAt: string;
   location: string;
+  salaryMin: string;
+  salaryMax: string;
 }

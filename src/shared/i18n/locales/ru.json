@@ -23,5 +23,18 @@
   },
   "toast-errors": {
     "UNAUTHORIZED": "Неверные учетные данные"
+  },
+  "vacancy-hero": {
+    "back-button": "Вернуться ко всем вакансиям",
+    "department": "Отдел",
+    "employment-time": "Рабочее время",
+    "posted": "Опубликовано",
+    "salary": "Заработная плата"
+  },
+  "vacancy-sections": {
+    "about": "О вакансии",
+    "responsibilities": "Обязанности",
+    "requirements": "Требования",
+    "weOffer": "Мы предлагаем"
   }
 }

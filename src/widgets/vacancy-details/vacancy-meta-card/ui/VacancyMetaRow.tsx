@@ -13,7 +13,7 @@ export const VacancyMetaRow = ({ item }: VacancyMetaRowProps) => {
 
   return (
     <div className={"grid gap-10 md:grid-cols-[1fr_3fr] -mt-14"}>
-      <VacancyMetaLabel icon={item.icon} label={item.label} />
+      <VacancyMetaLabel icon={item.icon} value={item.value} />
       <VacancyMetaPointsList
         points={currentVacancy.fullDescription[item.value]}
       />

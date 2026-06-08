@@ -23,7 +23,7 @@ const DropdownFlags = () => {
     i18n.changeLanguage(key);
     localStorage.setItem("cfb-locale", key);
     fetchVacancies();
-    fetchVacancyById(Number(id));
+    if (Number(id)) fetchVacancyById(Number(id));
   };
 
   const currentItem = FLAG_ITEMS.find((item) => item.key === i18n.language);

@@ -1,12 +1,15 @@
 import type { LucideIcon } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const VacancyMetaLabel = ({
   icon: Icon,
-  label,
+  value,
 }: {
   icon: LucideIcon;
-  label: string;
+  value: string;
 }) => {
+  const { t } = useTranslation();
+
   return (
     <div className={"flex items-center gap-5"}>
       <div
@@ -17,7 +20,7 @@ const VacancyMetaLabel = ({
         <Icon strokeWidth={1} />
       </div>
 
-      <h4 className={"text-h4"}>{label}</h4>
+      <h4 className={"text-h4"}>{t(`vacancy-sections.${value}`)}</h4>
     </div>
   );
 };
