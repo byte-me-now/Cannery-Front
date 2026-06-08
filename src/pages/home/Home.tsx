@@ -10,7 +10,7 @@ const Home = () => {
     description: t("meta.homeDescription"),
   });
   return (
-    <div className={"px-8 sm:px-0 mx-auto"}>
+    <div className={"px-8 mx-auto"}>
       <HomeHero />
 
       <VacanciesList />

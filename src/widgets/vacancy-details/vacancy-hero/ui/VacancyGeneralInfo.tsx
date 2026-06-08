@@ -15,7 +15,7 @@ const VacancyGeneralInfo = () => {
       >
         {currentVacancy.department}
       </p>
-      <h1 className={"text-accent text-h1 font-heading"}>
+      <h1 className={"text-accent text-h3 sm:text-h2 font-heading "}>
         {currentVacancy.title}
       </h1>
       <p className={"text-accent flex items-center gap-3 text-body"}>

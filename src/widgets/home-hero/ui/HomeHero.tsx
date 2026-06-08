@@ -9,7 +9,7 @@ const HomeHero = () => {
   return (
     <section
       className={
-        "w-full py-20 bg-cover bg-center bg-no-repeat  mx-auto text-center"
+        "w-[100vw] -ml-8 px-8 py-20 bg-cover bg-center bg-no-repeat  mx-auto text-center"
       }
       style={{ backgroundImage: `url(${backgroundImage})` }}
     >
@@ -17,12 +17,16 @@ const HomeHero = () => {
         <div className={"text-left"}>
           <h1
             className={
-              "uppercase text-h1 text-accent font-heading tracking-tight"
+              "uppercase text-h2 text-accent font-heading tracking-tight lg:text-h1"
             }
           >
             {t("home-hero.title")}
           </h1>
-          <p className={"text-body  mt-4 text-zinc-100 whitespace-pre-line"}>
+          <p
+            className={
+              "text-body  mt-4 text-zinc-100 whitespace-pre-line text-[14px] lg:text-[16px]"
+            }
+          >
             {t("home-hero.description")}
           </p>
 

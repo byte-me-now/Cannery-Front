@@ -26,7 +26,7 @@ const Modal = ({ isOpen, close, children }: ModalProps) => {
             {...overlayAnimation}
           >
             <motion.div
-              className="w-full max-w-md rounded-2xl border border-white/10 bg-surface p-6 relative"
+              className="w-full max-w-sm sm:max-w-md rounded-2xl border border-white/10 bg-surface p-6 relative"
               onClick={(e) => e.stopPropagation()}
               {...modalAnimation}
             >

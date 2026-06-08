@@ -15,13 +15,14 @@ const VacancySortButtons = () => {
 
   return (
     <>
-      {buttons.map(({ field, icon }) => (
+      {buttons.map(({ field, icon: Icon }) => (
         <button
           key={field}
           onClick={() => setSortField(field)}
-          className={`${sortField === field ? "bg-primary" : "bg-surface"} opacity-85 text-[12px] sm:text-[1rem] text-accent p-3 rounded-2xl flex gap-3 transition-all duration-200 items-center hover:opacity-70`}
+          className={`${sortField === field ? "bg-primary" : "bg-surface"} opacity-85 text-[12px] sm:text-[1rem] text-accent p-2 sm:p-3 rounded-2xl flex gap-2 sm:gap-3 transition-all duration-200 items-center hover:opacity-70`}
         >
-          {icon} {t(`vacancies-list.${field}`)}
+          <Icon className="size-[15px] sm:size-6" />{" "}
+          {t(`vacancies-list.${field}`)}
         </button>
       ))}
     </>

@@ -49,9 +49,11 @@ const VacanciesList = () => {
       {!isLoadingList && !listError && vacancies.length > 0 && (
         <>
           <VacancySort />
-          {sortedVacancies.map((vacancy) => (
-            <VacancyCard vacancy={vacancy} key={vacancy.id} />
-          ))}
+          <div className={"flex flex-col md:grid md:grid-cols-2 gap-5"}>
+            {sortedVacancies.map((vacancy, index) => (
+              <VacancyCard vacancy={vacancy} key={vacancy.id} index={index} />
+            ))}
+          </div>
         </>
       )}
     </section>

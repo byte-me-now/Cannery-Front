@@ -5,10 +5,10 @@ const FactoryInfoCard = () => {
   const { t } = useTranslation();
 
   return (
-    <div className={"p-3 rounded-2xl w-[350px] h-[350px] bg-surface"}>
+    <div className={"p-3 rounded-2xl w-[275px] hidden sm:block bg-surface"}>
       <div
         className={
-          "bg-center bg-no-repeat bg-cover w-[330px] rounded-2xl h-[140px] mx-auto"
+          "bg-center bg-no-repeat bg-cover w-[250px] rounded-2xl h-[110px] mx-auto"
         }
         style={{ backgroundImage: `url(${about})` }}
       />
@@ -19,7 +19,7 @@ const FactoryInfoCard = () => {
       >
         {t("home-hero.about-title")}
       </p>
-      <p className={"text-left text-body mt-2 text-zinc-400"}>
+      <p className={"text-left text-[14px] mt-2 text-zinc-400"}>
         {t("home-hero.about-description")}
       </p>
     </div>

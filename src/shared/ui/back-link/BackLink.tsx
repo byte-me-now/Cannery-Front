@@ -9,7 +9,7 @@ const BackLink = () => {
     <Link
       to={"/"}
       className={
-        "text-accent flex gap-3 items-center h-20 w-max transition-all duration-200 hover:text-primary"
+        "text-accent flex gap-3 items-center h-20 w-max transition-all duration-200 hover:opacity-70"
       }
     >
       <ArrowLeft strokeWidth={1} />
