@@ -1,6 +1,6 @@
 import VacancyMetaCard from "src/widgets/vacancy-details/vacancy-meta-card/ui/VacancyMetaCard.tsx";
 import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
-import VacancyContacts from "src/widgets/vacancy-details/vacancy-sections/ui/VacancyContacts.tsx";
+import VacancyContacts from "src/entities/contacts/ui/VacancyContacts.tsx";
 
 const VacancySections = () => {
   const { currentVacancy } = useVacancyStore();

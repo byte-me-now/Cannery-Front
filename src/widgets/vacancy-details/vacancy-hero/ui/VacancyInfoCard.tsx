@@ -16,7 +16,7 @@ const VacancyInfoCard = () => {
       }
     >
       {metaItems.map((item) => (
-        <MetaItem icon={item.icon}>
+        <MetaItem icon={item.icon} key={item.value}>
           <MetaText label={item.label} value={item.value} />
         </MetaItem>
       ))}
