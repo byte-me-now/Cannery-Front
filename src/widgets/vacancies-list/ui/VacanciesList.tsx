@@ -39,7 +39,7 @@ const VacanciesList = () => {
   return (
     <section
       className={
-        "max-w-[1440px] mt-16 py-5  mx-auto text-center space-y-8 overflow-x-hidden"
+        "max-w-[1440px] -mt-6 pb-6  mx-auto text-center space-y-8 overflow-x-hidden"
       }
     >
       {isLoadingList && <VacancyCardSkeletonList />}

@@ -1,14 +1,20 @@
 {
+  "common": {
+    "salary-negotiable": "Salary negotiable"
+  },
   "header": {
     "sign-in": "Sign in"
   },
   "footer": {
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "disclaimer": "Demo project.\nNot affiliated with the original Beregove Canning Factory."
   },
   "home-hero": {
     "title": "Work with us.",
-    "description": "Explore our careers page and see if any of our open jobs would be a great fit for you.",
-    "button": "Featured"
+    "description": "Explore our careers page and see \nif any of our open jobs would be a great fit for you.",
+    "button": "Featured",
+    "about-title": "About the factory",
+    "about-description": "Beregovsky Cannery is a modern enterprise with a long history. We produce natural canned vegetables, preserving the traditions of quality and taking care of the future."
   },
   "vacancies-list": {
     "relevance": "By relevance",
@@ -36,5 +42,10 @@
     "responsibilities": "Responsibilities",
     "requirements": "Requirements",
     "weOffer": "We offer"
+  },
+  "meta": {
+    "homeTitle": "Beregovsky Cannery",
+    "homeDescription": "Career opportunities at Beregovsky Cannery",
+    "vacancyDescription": "Vacancy details and job requirements"
   }
 }

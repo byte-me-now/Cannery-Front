@@ -10,7 +10,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#0B93EF",
+        primary: "#22361e",
         secondary: "#FED33A",
         accent: "#FFFFFF",
         error: "#C31B1B",
@@ -19,7 +19,8 @@ export default {
         surface: "#1D2021",
       },
       fontFamily: {
-        sans: ["Nunito", "system-ui", "sans-serif"],
+        sans: ["Inter", "system-ui", "sans-serif"],
+        heading: ["Montserrat", "system-ui", "sans-serif"],
       },
       fontSize: {
         h1: ["3.5rem", { lineHeight: "1.1", fontWeight: "700" }],

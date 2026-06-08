@@ -20,7 +20,9 @@ const VacancyMetaLabel = ({
         <Icon strokeWidth={1} />
       </div>
 
-      <h4 className={"text-h4"}>{t(`vacancy-sections.${value}`)}</h4>
+      <h4 className={"text-h4 font-heading"}>
+        {t(`vacancy-sections.${value}`)}
+      </h4>
     </div>
   );
 };

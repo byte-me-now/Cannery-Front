@@ -40,6 +40,6 @@ export const getVacancyMetaConfig = (vacancy: Vacancy): MetaConfigItem[] => [
     id: "salary",
     icon: Banknote,
     label: i18n.t("vacancy-hero.salary"),
-    value: formatSalary(vacancy.salaryMin, vacancy.salaryMax, i18n.language),
+    value: formatSalary(vacancy, i18n.language),
   },
 ];

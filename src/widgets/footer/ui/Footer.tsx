@@ -19,6 +19,9 @@ const Footer = () => {
           {" "}
           © 2026 PortalCode. {t("footer.rights")}
         </p>
+        <p className={"text-zinc-500 mt-4 whitespace-pre-line text-center"}>
+          {t("footer.disclaimer")}
+        </p>
         <div className={"flex gap-3 mt-6 items-center"}>
           <a href="https://t.me/portalcodeweb" target={"_blank"}>
             <Telegram className={"w-[40px] h-auto"} />
