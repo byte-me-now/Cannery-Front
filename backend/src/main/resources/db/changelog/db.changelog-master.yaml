@@ -1,0 +1,20 @@
+databaseChangeLog:
+  - include:
+      file: classpath:db/changelog/changes/001-create-vacancies-table.sql
+  - include:
+      file: classpath:db/changelog/changes/002-create-job-applications-table.sql
+  - include:
+      file: classpath:db/changelog/changes/003-create-contact-messages-table.sql
+  - include:
+      file: classpath:db/changelog/changes/004-create-products-table.sql
+  - include:
+      file: classpath:db/changelog/changes/005-seed-data.sql
+  - include:
+      file: classpath:db/changelog/changes/006-alter-vacancies-table.sql
+  - include:
+      file: classpath:db/changelog/changes/007-seed-vacancies.sql
+  - include:
+      file: classpath:db/changelog/changes/008-add-vacancies-localization.sql
+  - include:
+      file: classpath:db/changelog/changes/009-seed-vacancies-multilingual.sql
+
