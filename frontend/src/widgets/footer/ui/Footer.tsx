@@ -42,12 +42,12 @@ const Footer = () => (
 
       <div className={"flex flex-col gap-1.5"}>
         <SectionLabel>Контакти</SectionLabel>
-        {CONTACTS.map(({ href, icon, label, external }) => (
+        {CONTACTS.map(({ href, icon, label, ...rest }) => (
           <a
             key={href}
             href={href}
-            target={external ? "_blank" : undefined}
-            rel={external ? "noopener noreferrer" : undefined}
+            target={"external" in rest && rest.external ? "_blank" : undefined}
+            rel={"external" in rest && rest.external ? "noopener noreferrer" : undefined}
             className={"flex items-center gap-2 text-zinc-500 hover:text-zinc-300 transition-colors text-sm"}
           >
             {icon}

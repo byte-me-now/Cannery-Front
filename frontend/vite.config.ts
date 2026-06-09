@@ -37,11 +37,11 @@ export default defineConfig(({ mode }) => {
     build: {
       rollupOptions: {
         output: {
-          manualChunks: {
-            "vendor-react": ["react", "react-dom", "react-router-dom"],
-            "vendor-ui": ["@heroui/react", "framer-motion"],
-            "vendor-i18n": ["i18next", "react-i18next"],
-            "vendor-misc": ["axios", "zustand", "lucide-react"],
+          manualChunks(id) {
+            if (id.includes("react-dom") || id.includes("react-router")) return "vendor-react";
+            if (id.includes("@heroui") || id.includes("framer-motion")) return "vendor-ui";
+            if (id.includes("i18next")) return "vendor-i18n";
+            if (id.includes("axios") || id.includes("zustand") || id.includes("lucide-react")) return "vendor-misc";
           },
         },
       },
