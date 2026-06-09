@@ -1,293 +1,142 @@
 import type { Vacancy } from "src/entities/vacancy/model/types.ts";
+import type { Contacts } from "src/entities/contacts/model/types.ts";
 
 export const mockVacancies: Vacancy[] = [
   {
     id: 1,
-    title: "Production Manager",
-    department: "Production",
-    location: "Moscow, Russia",
+    title: "Оператор консервної лінії",
+    department: "PRODUCTION",
+    location: "Берегове",
+    employmentType: "FULL_TIME",
+    salaryMin: "18000",
+    salaryMax: "25000",
+    postedAt: "20.05.2026",
     fullDescription: {
       about:
-        "We are looking for a strong production manager to oversee daily factory processes and maintain operational stability.",
-
+        "Запрошуємо активних та відповідальних фахівців на Берегівський консервний завод для роботи на автоматизованих лініях виробництва овочевих консервів, соків та варення. Сезонний пік виробництва припадає на серпень-жовтень, під час якого забезпечується додаткове преміювання.",
       responsibilities: [
-        "Manage production workflows",
-        "Coordinate factory teams",
-        "Monitor production efficiency",
+        "Керування автоматизованими закаточними машинами та лініями розливу консервації",
+        "Контроль параметрів стерилізації в автоклавах згідно з технологічними картами",
+        "Налаштування та підготовка обладнання до роботи, проведення санітарної обробки лінії",
+        "Моніторинг герметичності банок та якості наклеювання етикеток на лінії",
+        "Дотримання правил техніки безпеки та виробничої санітарії",
       ],
-
       requirements: [
-        "Experience in manufacturing",
-        "Leadership skills",
-        "Ability to solve operational problems",
+        "Технічна освіта або досвід роботи на виробничому обладнанні від 1 року",
+        "Знання будови та принципів роботи консервного обладнання",
+        "Наявність діючої медичної книжки (обов'язково)",
+        "Уважність до деталей, швидкість реакції та висока дисциплінованість",
       ],
-
       weOffer: [
-        "Stable salary",
-        "Career growth",
-        "Modern production facilities",
+        "Стабільно висока заробітна плата (оклад + сезонні премії)",
+        "Змінний графік роботи (2/2, включаючи нічні зміни в пік сезону)",
+        "Безкоштовне гаряче харчування в їдальні заводу",
+        "Забезпечення якісним фірмовим спецодягом та ЗІЗ",
       ],
     },
-    employmentType: "Full time",
-    postedAt: "2026-05-20",
   },
-
   {
     id: 2,
-    title: "Logistics Coordinator",
-    department: "Logistics",
-    location: "Saint Petersburg, Russia",
-    employmentType: "Full time",
+    title: "Інспектор контролю якості",
+    department: "QUALITY_CONTROL",
+    location: "Берегове",
+    employmentType: "FULL_TIME",
+    salaryMin: "22000",
+    salaryMax: "32000",
+    postedAt: "21.05.2026",
     fullDescription: {
       about:
-        "Join our logistics team and help optimize transportation routes and warehouse operations.",
-
+        "Берегівський консервний завод запрошує інспектора контролю якості до нашої лабораторії. Ми випускаємо продукцію за найсуворішими стандартами ДСТУ та HACCP, тому контроль кожного етапу є критично важливим для забезпечення бездоганного смаку нашої консервації.",
       responsibilities: [
-        "Track shipments",
-        "Work with suppliers",
-        "Prepare logistics reports",
+        "Вхідний контроль якості сировини (овочів, фруктів) від місцевих закарпатських фермерів",
+        "Перевірка дотримання санітарно-гігієнічних норм персоналом на виробництві",
+        "Фізико-хімічний аналіз готової продукції (кислотність, вміст цукру, сухих речовин)",
+        "Контроль дотримання температурних режимів пастеризації та стерилізації",
+        "Ведення лабораторних журналів та оформлення сертифікатів відповідності",
       ],
-
       requirements: [
-        "Attention to detail",
-        "Communication skills",
-        "Basic logistics knowledge",
+        "Вища освіта в галузі харчових технологій, хімії або біології",
+        "Практичні знання стандартів HACCP (ISO 22000) та ДСТУ",
+        "Досвід роботи в хімічній або харчовій лабораторії від 1 року",
+        "Наявність діючої медичної книжки та висока відповідальність",
       ],
-
-      weOffer: ["Flexible schedule", "Friendly team", "Corporate benefits"],
+      weOffer: [
+        "Конкурентна заробітна плата та офіційне працевлаштування",
+        "Змінний графік роботи (позмінно в сезон збору та консервації врожаю)",
+        "Сучасне лабораторне обладнання та навчання за рахунок компанії",
+        "Повний соціальний пакет, медичне страхування",
+      ],
     },
-    postedAt: "2026-05-18",
   },
-
   {
     id: 3,
-    title: "Quality Assurance Specialist",
-    department: "Quality Control",
-    location: "Kazan, Russia",
-    employmentType: "Full time",
+    title: "Бухгалтер",
+    department: "ACCOUNTING",
+    location: "Берегове",
+    employmentType: "FULL_TIME",
+    salaryMin: "22000",
+    salaryMax: "35000",
+    postedAt: "22.05.2026",
     fullDescription: {
       about:
-        "We need a specialist who will maintain high product quality standards across all production lines.",
-
+        "Шукаємо досвідченого бухгалтера до фінансового відділу нашого заводу в м. Берегове. Ви будете забезпечувати ведення обліку виробничих операцій, роботу з фермерськими господарствами та контроль розрахунків з постачальниками та покупцями.",
       responsibilities: [
-        "Inspect products",
-        "Prepare quality reports",
-        "Monitor production standards",
+        "Ведення бухгалтерського та податкового обліку виробничих витрат консервного заводу",
+        "Калькулювання собівартості готової продукції (овочеві консерви, соки, джеми)",
+        "Первинний облік операцій з постачальниками сировини, тари та пакувальних матеріалів",
+        "Підготовка податкової звітності та взаємодія з державними органами контролю",
+        "Участь у проведенні інвентаризацій на складах сировини та готової продукції",
       ],
-
       requirements: [
-        "Analytical mindset",
-        "Experience in QA",
-        "Understanding of food production",
+        "Вища фінансова або економічна освіта (Бухгалтерський облік та аудит)",
+        "Досвід роботи бухгалтером на виробничому підприємстві від 3 років",
+        "Впевнений користувач 1С:Підприємство 8, M.E.Doc, Excel",
+        "Знання податкового законодавства України та специфіки обліку ПДВ у виробництві",
       ],
-
-      weOffer: ["Official employment", "Paid vacation", "Growth opportunities"],
+      weOffer: [
+        "Стабільна робота на провідному підприємстві Закарпаття",
+        "Стандартний графік роботи: Пн-Пт з 08:00 до 17:00",
+        "Сучасний офіс на території заводу з комфортним робочим місцем",
+        "Професійний розвиток та регулярне навчання за рахунок компанії",
+      ],
     },
-    postedAt: "2026-05-16",
   },
-
   {
     id: 4,
-    title: "Frontend Developer",
-    employmentType: "Full time",
-    department: "IT",
-    location: "Remote",
+    title: "Оператор складу",
+    department: "LOGISTICS",
+    location: "Берегове",
+    employmentType: "FULL_TIME",
+    salaryMin: "17000",
+    salaryMax: "23000",
+    postedAt: "23.05.2026",
     fullDescription: {
       about:
-        "We are expanding our internal digital systems and looking for a frontend developer to join the team.",
-
+        "Берегівський консервний завод шукає оператора складу для приймання сільськогосподарської продукції від закарпатських фермерів, розміщення та обліку тари, а також відвантаження готових консервованих товарів дистриб'юторам.",
       responsibilities: [
-        "Build React applications",
-        "Maintain UI components",
-        "Collaborate with backend developers",
+        "Приймання сировини (овочі, фрукти) та пакувальних матеріалів відповідно до накладних",
+        "Завантаження, розвантаження та розміщення палет із консервацією за допомогою навантажувача",
+        "Формування партій готової продукції для відправки національним торговельним мережам",
+        "Контроль умов зберігання продукції відповідно до вимог санітарії та товарного сусідства",
+        "Участь у планових інвентаризаціях та робота з терміналами збору даних (ТЗД)",
       ],
-
       requirements: [
-        "React knowledge",
-        "TypeScript basics",
-        "Understanding of REST APIs",
+        "Досвід роботи на складі або виробництві від 1 року",
+        "Наявність посвідчення водія автонавантажувача (бажано)",
+        "Розуміння правил розміщення товарів, вимог безпеки та санітарних норм",
+        "Відповідальність, пунктуальність та відсутність протипоказань до фізичної праці",
       ],
-
       weOffer: [
-        "Remote work",
-        "Flexible hours",
-        "Interesting internal projects",
+        "Офіційна оплата праці (оклад + щомісячні бонуси за обсяги обробки)",
+        "Змінний графік роботи (позмінно в сезон заготівлі овочів серпень-жовтень)",
+        "Сучасний складський комплекс із комфортними побутовими приміщеннями",
+        "Безкоштовні обіди та якісний робочий спецодяг",
       ],
     },
-    postedAt: "2026-05-14",
-  },
-
-  {
-    id: 5,
-    title: "HR Manager",
-    department: "Human Resources",
-    location: "Ufa, Russia",
-    employmentType: "Full time",
-    fullDescription: {
-      about:
-        "We are searching for an HR manager who can improve hiring efficiency and employee engagement.",
-
-      responsibilities: [
-        "Conduct interviews",
-        "Manage onboarding",
-        "Coordinate employee records",
-      ],
-
-      requirements: [
-        "Strong communication skills",
-        "HR experience",
-        "Organizational skills",
-      ],
-
-      weOffer: [
-        "Comfortable office",
-        "Professional development",
-        "Supportive environment",
-      ],
-    },
-    postedAt: "2026-05-12",
-  },
-
-  {
-    id: 6,
-    title: "Warehouse Operator",
-    department: "Warehouse",
-    location: "Novosibirsk, Russia",
-    employmentType: "Full time",
-    fullDescription: {
-      about:
-        "We are looking for a warehouse operator to maintain inventory accuracy and organization.",
-
-      responsibilities: [
-        "Receive shipments",
-        "Organize inventory",
-        "Prepare goods for delivery",
-      ],
-
-      requirements: [
-        "Physical endurance",
-        "Responsibility",
-        "Basic warehouse experience",
-      ],
-
-      weOffer: ["Shift schedule", "Stable income", "Friendly team"],
-    },
-    postedAt: "2026-05-11",
-  },
-
-  {
-    id: 7,
-    title: "Marketing Specialist",
-    department: "Marketing",
-    location: "Yekaterinburg, Russia",
-    employmentType: "Full time",
-    fullDescription: {
-      about:
-        "We are growing our online presence and need a marketing specialist to support digital campaigns.",
-
-      responsibilities: [
-        "Create marketing campaigns",
-        "Analyze audience metrics",
-        "Manage social media",
-      ],
-
-      requirements: [
-        "Creativity",
-        "Marketing experience",
-        "Content creation skills",
-      ],
-
-      weOffer: [
-        "Creative environment",
-        "Flexible workflow",
-        "Career opportunities",
-      ],
-    },
-    postedAt: "2026-05-09",
-  },
-
-  {
-    id: 8,
-    title: "Factory Electrician",
-    department: "Maintenance",
-    location: "Chelyabinsk, Russia",
-    employmentType: "Full time",
-    fullDescription: {
-      about:
-        "We are seeking an experienced electrician to ensure stable operation of factory systems.",
-
-      responsibilities: [
-        "Repair equipment",
-        "Inspect electrical systems",
-        "Prevent technical failures",
-      ],
-
-      requirements: [
-        "Electrical certification",
-        "Technical skills",
-        "Experience with industrial systems",
-      ],
-
-      weOffer: ["Reliable salary", "Modern equipment", "Long-term employment"],
-    },
-    postedAt: "2026-05-07",
-  },
-
-  {
-    id: 9,
-    title: "Accountant",
-    department: "Accounting",
-    location: "Samara, Russia",
-    employmentType: "Full time",
-    fullDescription: {
-      about:
-        "We are looking for a detail-oriented accountant to manage financial reporting and documentation.",
-
-      responsibilities: [
-        "Prepare financial reports",
-        "Process invoices",
-        "Maintain accounting records",
-      ],
-
-      requirements: [
-        "Accounting knowledge",
-        "Attention to detail",
-        "Experience with spreadsheets",
-      ],
-
-      weOffer: [
-        "Official employment",
-        "Stable schedule",
-        "Professional growth",
-      ],
-    },
-    postedAt: "2026-05-05",
-  },
-
-  {
-    id: 10,
-    title: "Supply Chain Analyst",
-    department: "Supply Chain",
-    location: "Nizhny Novgorod, Russia",
-    employmentType: "Full time",
-    fullDescription: {
-      about:
-        "Join our supply chain department to improve operational efficiency and supplier coordination.",
-
-      responsibilities: [
-        "Analyze logistics data",
-        "Optimize supply processes",
-        "Coordinate with suppliers",
-      ],
-
-      requirements: [
-        "Analytical thinking",
-        "Excel skills",
-        "Supply chain understanding",
-      ],
-
-      weOffer: ["Career growth", "Modern office", "Interesting challenges"],
-    },
-    postedAt: "2026-05-03",
   },
 ];
+
+export const mockContacts: Contacts = {
+  phone: "+380634663548",
+  telegram: "Dmitry_Evdokimov140",
+};
