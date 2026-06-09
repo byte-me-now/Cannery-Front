@@ -1,20 +1,18 @@
-import { ChevronDown } from "lucide-react";
+import backgroundImage from "src/widgets/home-hero/assets/hero-back.jpg";
+import FactoryInfoCard from "src/widgets/home-hero/ui/FactoryInfoCard.tsx";
+import FactoryTitleCard from "src/widgets/home-hero/ui/FactoryTitleCard.tsx";
 
 const HomeHero = () => {
   return (
-    <section className={"max-w-[1440px] mt-40  mx-auto text-center"}>
-      <h1 className={"uppercase text-h1 text-accent tracking-tight"}>
-        Work with us.
-      </h1>
-      <p className={"text-body  mt-4 text-zinc-400"}>
-        Explore our careers page and see if any of our open jobs would be a
-        great fit for you.
-      </p>
-
-      <div className="mt-10 inline-flex items-center border border-solid border-transparent transition-all duration-200 gap-2 rounded-2xl bg-surface hover:border-primary px-4 py-3 text-accent cursor-pointer">
-        <span>Featured</span>
-
-        <ChevronDown size={18} />
+    <section
+      className={
+        "w-[100vw] -ml-8 px-8 py-20 bg-cover bg-center bg-no-repeat  mx-auto text-center"
+      }
+      style={{ backgroundImage: `url(${backgroundImage})` }}
+    >
+      <div className={"max-w-[1440px] flex justify-between mx-auto"}>
+        <FactoryTitleCard />
+        <FactoryInfoCard />
       </div>
     </section>
   );

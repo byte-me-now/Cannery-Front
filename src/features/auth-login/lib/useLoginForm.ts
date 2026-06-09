@@ -3,6 +3,7 @@ import type { LoginFormFields } from "src/features/auth-login/model/types.ts";
 import toast from "react-hot-toast";
 import { loginRequest } from "src/features/auth-login/api/login.ts";
 import type { ApiError } from "src/entities/vacancy/api/types.ts";
+import { useTranslation } from "react-i18next";
 
 export const useLoginForm = () => {
   const {
@@ -11,6 +12,8 @@ export const useLoginForm = () => {
     formState: { isSubmitting },
   } = useForm<LoginFormFields>();
 
+  const { t } = useTranslation();
+
   const onSubmit: SubmitHandler<LoginFormFields> = async ({
     email,
     password,
@@ -18,8 +21,8 @@ export const useLoginForm = () => {
     try {
       await loginRequest(email, password);
     } catch (error) {
-      const { message } = error as ApiError;
-      toast.error(message);
+      const { code } = error as ApiError;
+      toast.error(t(`toast-errors.${code}`));
     }
   };
 

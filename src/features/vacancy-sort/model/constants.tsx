@@ -2,11 +2,10 @@ import { Target, CalendarArrowDown, ArrowUpAZ } from "lucide-react";
 import type { SortField } from "src/entities/vacancy/model/store.types.ts";
 
 export const buttons = [
-  { field: "relevance" as SortField, icon: <Target />, label: "By relevance" },
+  { field: "relevance" as SortField, icon: Target },
   {
     field: "date" as SortField,
-    icon: <CalendarArrowDown />,
-    label: "By creation date",
+    icon: CalendarArrowDown,
   },
-  { field: "alphabet" as SortField, icon: <ArrowUpAZ />, label: "By alphabet" },
+  { field: "alphabet" as SortField, icon: ArrowUpAZ },
 ];

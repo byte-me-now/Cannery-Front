@@ -1,7 +1,10 @@
 import { Logo } from "src/shared/assets/icons/index";
 import { LinkedIn, Telegram } from "src/shared/assets/icons/";
+import { useTranslation } from "react-i18next";
 
 const Footer = () => {
+  const { t } = useTranslation();
+
   return (
     <footer className={"backdrop-blur-xl z-50 bg-surface/70 py-7 px-8 mt-10"}>
       <div
@@ -14,7 +17,10 @@ const Footer = () => {
         </a>
         <p className={"text-zinc-400 mt-4"}>
           {" "}
-          © 2026 PortalCode. All rights reserved.
+          © 2026 PortalCode. {t("footer.rights")}
+        </p>
+        <p className={"text-zinc-500 mt-4 whitespace-pre-line text-center"}>
+          {t("footer.disclaimer")}
         </p>
         <div className={"flex gap-3 mt-6 items-center"}>
           <a href="https://t.me/portalcodeweb" target={"_blank"}>

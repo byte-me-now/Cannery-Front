@@ -2,7 +2,7 @@ import VacancySortButtons from "src/features/vacancy-sort/ui/VacancySortButtons.
 
 const VacancySort = () => {
   return (
-    <div className={"flex gap-3 w-full sm:w-[75%] mx-auto"}>
+    <div className={"flex gap-3 w-full mx-auto"}>
       <VacancySortButtons />
     </div>
   );

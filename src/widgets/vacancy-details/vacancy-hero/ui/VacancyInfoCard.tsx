@@ -12,11 +12,11 @@ const VacancyInfoCard = () => {
   return (
     <div
       className={
-        "bg-surface text-accent flex flex-col justify-between rounded-2xl p-5 w-full max-w-[200px] md:max-w-[320px]"
+        "bg-surface text-accent flex flex-col gap-2 sm:gap-3 rounded-2xl p-3 sm:p-5 w-full max-w-[170px] sm:max-w-[200px] md:max-w-[320px]"
       }
     >
       {metaItems.map((item) => (
-        <MetaItem icon={item.icon}>
+        <MetaItem icon={item.icon} key={item.value}>
           <MetaText label={item.label} value={item.value} />
         </MetaItem>
       ))}

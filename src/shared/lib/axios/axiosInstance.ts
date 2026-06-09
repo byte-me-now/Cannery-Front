@@ -4,9 +4,16 @@ import type {
   ApiErrorResponse,
 } from "src/entities/vacancy/api/types.ts";
 import { API_URL } from "src/shared/config/env.ts";
+import i18n from "src/shared/i18n/index.ts";
 
 export const axiosInstance = axios.create({
   baseURL: API_URL,
+});
+
+axiosInstance.interceptors.request.use((config) => {
+  const locale = i18n.language;
+  config.headers["Accept-Language"] = locale;
+  return config;
 });
 
 axiosInstance.interceptors.response.use(

@@ -39,7 +39,7 @@ const VacanciesList = () => {
   return (
     <section
       className={
-        "max-w-[1440px] mt-16 py-5  mx-auto text-center space-y-8 overflow-x-hidden"
+        "max-w-[1440px] -mt-6 pb-6  mx-auto text-center space-y-8 overflow-x-hidden"
       }
     >
       {isLoadingList && <VacancyCardSkeletonList />}
@@ -49,9 +49,11 @@ const VacanciesList = () => {
       {!isLoadingList && !listError && vacancies.length > 0 && (
         <>
           <VacancySort />
-          {sortedVacancies.map((vacancy) => (
-            <VacancyCard vacancy={vacancy} key={vacancy.id} />
-          ))}
+          <div className={"flex flex-col md:grid md:grid-cols-2 gap-5"}>
+            {sortedVacancies.map((vacancy, index) => (
+              <VacancyCard vacancy={vacancy} key={vacancy.id} index={index} />
+            ))}
+          </div>
         </>
       )}
     </section>
