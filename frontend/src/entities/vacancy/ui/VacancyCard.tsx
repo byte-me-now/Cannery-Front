@@ -10,7 +10,7 @@ interface VacancyCardProps {
 }
 
 const VacancyCard = ({ vacancy }: VacancyCardProps) => {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
   const currentBg = backgrounds[vacancy.id % backgrounds.length];
 
   return (
@@ -36,7 +36,7 @@ const VacancyCard = ({ vacancy }: VacancyCardProps) => {
             "text-body p-2 bg-white/10 backdrop-blur-md border border-solid border-white/30 font-semibold w-max rounded-2xl shadow-sm"
           }
         >
-          {vacancy.department}
+          {t(`departments.${vacancy.department}`, vacancy.department)}
         </p>
         <div className={"flex flex-col gap-1 w-full text-h5 xl:text-h4"}>
           <h2 className={"font-heading text-zinc-300 leading-tight"}>{vacancy.title}</h2>

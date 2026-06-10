@@ -43,6 +43,12 @@
     "requirements": "Требования",
     "weOffer": "Мы предлагаем"
   },
+  "departments": {
+    "PRODUCTION": "Производство",
+    "QUALITY_CONTROL": "Контроль качества",
+    "ACCOUNTING": "Бухгалтерия",
+    "LOGISTICS": "Логистика"
+  },
   "meta": {
     "homeTitle": "Береговский консервный завод",
     "homeDescription": "Вакансии Береговского консервного завода",

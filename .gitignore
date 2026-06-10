@@ -1,3 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Environment
 .env
-backend/.env
-frontend/.env
+.env.local
+
+# Node
+node_modules/
+
+# Build
+build/
+dist/
+target/
+
+# Logs
+*.log
+
+# Docker
+.dockerignore

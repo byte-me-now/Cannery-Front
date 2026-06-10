@@ -44,6 +44,12 @@
     "requirements": "Requirements",
     "weOffer": "We offer"
   },
+  "departments": {
+    "PRODUCTION": "Production",
+    "QUALITY_CONTROL": "Quality Control",
+    "ACCOUNTING": "Accounting",
+    "LOGISTICS": "Logistics"
+  },
   "meta": {
     "homeTitle": "Beregovsky Cannery",
     "homeDescription": "Career opportunities at Beregovsky Cannery",

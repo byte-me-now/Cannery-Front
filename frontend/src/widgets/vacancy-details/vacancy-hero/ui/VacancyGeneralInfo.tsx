@@ -1,7 +1,9 @@
 import { MapPin } from "lucide-react";
 import { useVacancyStore } from "src/entities/vacancy/model/store.ts";
+import { useTranslation } from "react-i18next";
 
 const VacancyGeneralInfo = () => {
+  const { t } = useTranslation();
   const { currentVacancy } = useVacancyStore();
 
   if (!currentVacancy) return null;
@@ -13,7 +15,7 @@ const VacancyGeneralInfo = () => {
           "bg-transparent border border-white/50 border-solid p-2 text-accent font-semibold text-sm inline-block rounded-2xl uppercase"
         }
       >
-        {currentVacancy.department}
+        {t(`departments.${currentVacancy.department}`, currentVacancy.department)}
       </p>
       <h1 className={"text-accent text-h3 sm:text-h2 font-heading "}>
         {currentVacancy.title}
