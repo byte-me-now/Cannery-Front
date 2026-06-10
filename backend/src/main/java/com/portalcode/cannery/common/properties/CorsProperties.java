@@ -6,5 +6,5 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 @Data
 @ConfigurationProperties(prefix = "server.cors")
 public class CorsProperties {
-    private String[] allowedOrigins = new String[] {"http://localhost:3000"};;
+    private String[] allowedOrigins = new String[] {"http://localhost:3001"};;
 }

@@ -4,3 +4,9 @@ build
 *.md
 .idea
 *.iml
+.env
+.env.example
+*.log
+README.md
+docker-compose.yml
+.gitattributes
